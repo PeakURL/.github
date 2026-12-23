@@ -1,6 +1,6 @@
 # PeakURL
 
-[![Release](https://github.com/PeakURL/PeakURL/actions/workflows/release-r2.yml/badge.svg)](https://github.com/PeakURL/PeakURL/actions/workflows/release-r2.yml)
+[![Release](https://github.com/PeakURL/PeakURL/actions/workflows/release.yml/badge.svg)](https://github.com/PeakURL/PeakURL/actions/workflows/release.yml)
 [![Containers](https://github.com/PeakURL/containers/actions/workflows/publish-image.yml/badge.svg)](https://github.com/PeakURL/containers/actions/workflows/publish-image.yml)
 [![CLI](https://github.com/PeakURL/CLI/actions/workflows/publish.yml/badge.svg)](https://github.com/PeakURL/CLI/actions/workflows/publish.yml)
 ![Docker](https://img.shields.io/docker/pulls/peakurl/peakurl?label=Docker&logo=docker&color=2496ED&labelColor=2f3136&style=flat)
